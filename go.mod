@@ -1,6 +1,6 @@
 module github.com/boyter/scc/v3
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/dbaggerman/cuba v0.3.2
@@ -9,7 +9,7 @@ require (
 	github.com/minio/blake2b-simd v0.0.0-20160723061019-3f5f724cb5b1
 	github.com/rs/zerolog v1.30.0
 	github.com/spf13/cobra v1.6.1
-	golang.org/x/text v0.8.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v2 v2.4.0
 )
 
